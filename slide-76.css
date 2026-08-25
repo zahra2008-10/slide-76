@@ -1,0 +1,28 @@
+.container-1 {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.container-2 {
+  border: 1.5px solid gray;
+  width: 390px;
+  height: 380px;
+  margin-left: -150px;
+  margin-top: 30px;
+}
+
+h6 {
+  font-size: larger;
+  padding-left: 20px;
+}
+
+p {
+  padding-left: 20px;
+  margin-top: -25px;
+}
+hr {
+  width: 370px;
+}
+img {
+  width: 250px;
+}
